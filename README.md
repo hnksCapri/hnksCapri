@@ -1,4 +1,4 @@
-# Hi, I’m Dante
+# Hi
 
 I build local-first AI tools and Windows desktop apps. I use Codex to explore architecture, implement features, and verify changes with automated tests.
 
